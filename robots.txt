@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://graysongroof.github.io/guns-of-eschaton-graphics-auto-detect-fix-aut/sitemap.xml
